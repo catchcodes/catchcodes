@@ -15,8 +15,8 @@
   <a href="https://github.com/hustvl/LENS">
       <img src="https://github-readme-stats.vercel.app/api/pin/?username=hustvl&repo=LENS">
   </a>  
-  <a href="https://github.com/catchcodes/catchcodes.github.io">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=catchcodes&repo=catchcodes.github.io">
+  <a href="https://github.com/catchcodes/LocalMem">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=catchcodes&repo=LocalMem">
   </a> 
 </figure>
 
